@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+</head>
+<!-- normal html page  -->
+<!-- <body>
+    <h1 align="Center">My Product Catalog </h1>
+    <table border="1" cellpadding="10" cellspacing="0" width="100%">
+        <tr bgcolor="#AECCE4">
+            <th>Product</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Price</th>
+            <th>Buy Now</th>
+        </tr>
+
+        <tr>
+            <td><img src="https://media.tatacroma.com/Croma%20Assets/Communication/Headphones%20and%20Earphones/Images/239033_0_aq6dfy.png" alt="Headphone" height="100px"></td>
+            <td>Wireless Headphone</td>
+            <td> High-quality sound with noise cancellation and long battery life.</td>
+            <td> <center>₹2,999</center></td>
+            <td><Center><button>add to Cart</button></Center></td>
+        </tr>
+
+        <tr>
+            <td><img src="https://imoostore.in/cdn/shop/files/imoo_Z1_Kids_Smart_Watch_-_Bamboo_Green.webp?v=1736401353&width=600" alt="Smart Watch" height="100px"></td>
+            <td>Smart Watch</td>
+            <td>Track Fitness, heart rate, and Sleep with customizable watch faces.</td>
+            <td><center>₹3,499</center></td>
+            <td><Center><button>add to Cart</button></Center></td>
+        </tr>
+
+        <tr>
+            <td><img src="https://media.tatacroma.com/Croma%20Assets/Entertainment/Speakers%20and%20Media%20Players/Images/251614_0_ghxuff.png" alt="Speaker" height="100px"></td>
+            <td>Bluetooth Speaker</td>
+            <td>Portable Speaker with deep bass and waterproof design.</td>
+            <td><center>₹1,899</center></td>
+            <td><Center><button>add to Cart</button></Center></td>
+        </tr>
+
+
+    </table>
+</body> -->
+
+<!-- with inline css -->
+<body style="font-family: 'Segoe UI', Arial, sans-serif; background: linear-gradient(135deg, #e3f2fd, #f5f7fa); margin: 0; padding: 0; color: #333;">
+
+    <h1 align="center" style="background-color: #017cee; color: white; margin: 0; padding: 25px 0; box-shadow: 0 4px 10px rgba(0,0,0,0.2); letter-spacing: 1px;">
+        🛍️ My Product Catalog
+    </h1>
+
+    <table border="0" cellpadding="15" cellspacing="0" width="90%" align="center" 
+           style="margin-top: 40px; border-collapse: collapse; background: white; box-shadow: 0 0 25px rgba(0,0,0,0.1); border-radius: 12px; overflow: hidden;">
+        
+        <tr bgcolor="#bbdefb" style="font-size: 20px; text-transform: uppercase; letter-spacing: 1px;">
+            <th style="padding: 15px;">Product</th>
+            <th style="padding: 15px;">Name</th>
+            <th style="padding: 15px;">Description</th>
+            <th style="padding: 15px;">Price</th>
+            <th style="padding: 15px;">Buy Now</th>
+        </tr>
+
+        <!-- Product 1 -->
+        <tr style="text-align: center; transition: all 0.3s ease; background-color: #fff;" 
+            onmouseover="this.style.backgroundColor='#e3f2fd'; this.style.transform='scale(1.02)';"
+            onmouseout="this.style.backgroundColor='#fff'; this.style.transform='scale(1)';">
+            
+            <td><img src="https://media.tatacroma.com/Croma%20Assets/Communication/Headphones%20and%20Earphones/Images/239033_0_aq6dfy.png" 
+                     alt="Headphone" height="100px" style="border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);"></td>
+            <td style="font-weight: bold;">Wireless Headphone</td>
+            <td>High-quality sound with noise cancellation and long battery life.</td>
+            <td style="color: #1976d2; font-weight: bold; font-size: 18px;">₹2,999</td>
+            <td><button style="background-color: #1976d2; color: white; border: none; padding: 10px 20px; 
+                               border-radius: 25px; cursor: pointer; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+                               transition: all 0.3s ease;"
+                        onmouseover="this.style.backgroundColor='#0d47a1';"
+                        onmouseout="this.style.backgroundColor='#1976d2';">Add to Cart</button></td>
+        </tr>
+
+        <!-- Product 2 -->
+        <tr style="text-align: center; transition: all 0.3s ease; background-color: #fff;" 
+            onmouseover="this.style.backgroundColor='#e3f2fd'; this.style.transform='scale(1.02)';"
+            onmouseout="this.style.backgroundColor='#fff'; this.style.transform='scale(1)';">
+
+            <td><img src="https://imoostore.in/cdn/shop/files/imoo_Z1_Kids_Smart_Watch_-_Bamboo_Green.webp?v=1736401353&width=600" 
+                     alt="Smart Watch" height="100px" style="border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);"></td>
+            <td style="font-weight: bold;">Smart Watch</td>
+            <td>Track Fitness, Heart Rate, and Sleep with customizable watch faces.</td>
+            <td style="color: #1976d2; font-weight: bold; font-size: 18px;">₹3,499</td>
+            <td><button style="background-color: #1976d2; color: white; border: none; padding: 10px 20px; 
+                               border-radius: 25px; cursor: pointer; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+                               transition: all 0.3s ease;"
+                        onmouseover="this.style.backgroundColor='#0d47a1';"
+                        onmouseout="this.style.backgroundColor='#1976d2';">Add to Cart</button></td>
+        </tr>
+
+        <!-- Product 3 -->
+        <tr style="text-align: center; transition: all 0.3s ease; background-color: #fff;" 
+            onmouseover="this.style.backgroundColor='#e3f2fd'; this.style.transform='scale(1.02)';"
+            onmouseout="this.style.backgroundColor='#fff'; this.style.transform='scale(1)';">
+
+            <td><img src="https://media.tatacroma.com/Croma%20Assets/Entertainment/Speakers%20and%20Media%20Players/Images/251614_0_ghxuff.png" 
+                     alt="Speaker" height="100px" style="border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);"></td>
+            <td style="font-weight: bold;">Bluetooth Speaker</td>
+            <td>Portable speaker with deep bass and waterproof design.</td>
+            <td style="color: #1976d2; font-weight: bold; font-size: 18px;">₹1,899</td>
+            <td><button style="background-color: #1976d2; color: white; border: none; padding: 10px 20px; 
+                               border-radius: 25px; cursor: pointer; font-weight: bold; box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+                               transition: all 0.3s ease;"
+                        onmouseover="this.style.backgroundColor='#0d47a1';"
+                        onmouseout="this.style.backgroundColor='#1976d2';">Add to Cart</button></td>
+        </tr>
+    </table>
+
+    <footer style="text-align:center; margin-top:40px; padding:20px; background-color:#1976d2; color:white; font-size:14px; box-shadow: 0 -3px 10px rgba(0,0,0,0.1);">
+        © 2025 My Product Store | Designed by <b>Sakeeb Liam</b>
+    </footer>
+
+</body>
+</html>
